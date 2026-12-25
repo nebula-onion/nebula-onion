@@ -5,9 +5,11 @@
   </picture>
 </p>
 
-Nebula is a family of self-hosted web applications for onion services: a search engine, a chat platform, a wallet and a hosting panel. They share one design and one goal, which is to work well in Tor Browser with JavaScript on or off.
+Welcome to the official GitHub profile of Nebula. We design, build and run our own services for the Tor network: a search engine, a chat platform, a wallet and hosting.
 
-## Projects
+**Our goal is to build the #1 search engine, chat, wallet and hosting service on Tor.** Every Nebula service is made to work well in Tor Browser, with JavaScript on or off.
+
+## Our projects
 
 <table>
   <tr>
@@ -46,7 +48,7 @@ Nebula is a family of self-hosted web applications for onion services: a search 
     <td width="50%" valign="top">
       <img src="assets/hosting.svg" width="44" height="44" alt=""><br>
       <b>Nebula Hosting</b><br>
-      Shop and customer panel for onion hosting.
+      Hosting for onion services.
       <ul>
         <li>Accounts without a name, email address or phone number</li>
         <li>Orders, renewals and cryptocurrency invoices</li>
@@ -56,7 +58,7 @@ Nebula is a family of self-hosted web applications for onion services: a search 
   </tr>
 </table>
 
-## How they are built
+## How we build
 
 - **Server-rendered first.** Pages come from the server, and JavaScript only adds convenience.
 - **Local assets.** Fonts, icons and scripts are served by the application itself.
@@ -81,4 +83,8 @@ Nebula is a family of self-hosted web applications for onion services: a search 
 | Nebula Wallet | 2.2.0 | Preparing for launch |
 | Nebula Hosting | 1.1.1 | Preparing for launch |
 
-The source code is currently private.
+## Ownership
+
+All Nebula projects are developed and owned by Nebula. They are proprietary and closed source, and they are not offered for download, resale or self-hosting.
+
+© 2026 Nebula. All rights reserved.
