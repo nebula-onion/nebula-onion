@@ -62,7 +62,7 @@ Welcome to the official GitHub profile of Nebula. We design, build and run our o
 
 - **Server-rendered first.** Pages come from the server, and JavaScript only adds convenience.
 - **Local assets.** Fonts, icons and scripts are served by the application itself.
-- **Tested before release.** Each project has its own automated test suite and goes through internal security reviews. These are not independent audits.
+- **Tested before release.** Each project has its own automated test suite and goes through internal security reviews. 
 
 ## Technology
 
